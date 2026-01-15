@@ -1,1 +1,1 @@
-console.log("Jeśli to widzisz to oznacza że wchodzisz w narzędzia dla developera, musisz iść zrobić szarlotkę a nie spoklądać na kod!!!");
+console.log("Jeśli to widzisz to oznacza że wchodzisz w narzędzia dla developera, musisz odzyskać przpis na szarlotkę i to już!!!");
